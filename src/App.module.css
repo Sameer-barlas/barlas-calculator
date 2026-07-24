@@ -1,0 +1,31 @@
+﻿.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0.75rem;
+  background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 22%),
+    radial-gradient(circle at bottom right, rgba(249, 115, 22, 0.14), transparent 18%),
+    linear-gradient(180deg, #f4f7fd 0%, #e7ecf6 100%);
+}
+
+.calculator {
+  width: min(420px, 100%);
+  padding: 1.4rem;
+  border-radius: 34px;
+  background: #ffffff;
+  border: 1px solid rgba(32, 45, 71, 0.08);
+  box-shadow: 0 30px 60px rgba(67, 84, 136, 0.12);
+  animation: floatIn 0.9s ease;
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
