@@ -4,7 +4,7 @@ function Display({ calval, animate }) {
     <input
       className={`${styles.display} ${animate ? styles.active : ""}`}
       type="text"
-      placeholder="enter the value here"
+      placeholder="calculate here"
       value={calval}
       readOnly
     />
